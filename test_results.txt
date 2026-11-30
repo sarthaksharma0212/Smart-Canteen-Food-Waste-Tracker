@@ -1,0 +1,10 @@
+test_calculation (test_tracker.TrackerTests.test_calculation) ... ok
+test_estimate (test_tracker.TrackerTests.test_estimate) ... ok
+test_invalid (test_tracker.TrackerTests.test_invalid) ... ok
+test_storage (test_tracker.TrackerTests.test_storage) ... ok
+test_zero (test_tracker.TrackerTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

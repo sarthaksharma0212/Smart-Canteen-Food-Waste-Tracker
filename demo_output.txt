@@ -1,0 +1,17 @@
+
+SMART CANTEEN | 1 Add | 2 View | 3 Daily summary
+4 Item summary | 5 Waste ranking | 6 Estimate | 0 Exit
+Choice: Rice: 11 kg left | 19.0% | REVIEW
+Sandwich: 40 pieces left | 17.0%
+
+SMART CANTEEN | 1 Add | 2 View | 3 Daily summary
+4 Item summary | 5 Waste ranking | 6 Estimate | 0 Exit
+Choice: Item: Unit: Suggested preparation: 65 pieces
+
+SMART CANTEEN | 1 Add | 2 View | 3 Daily summary
+4 Item summary | 5 Waste ranking | 6 Estimate | 0 Exit
+Choice: Date: Item: Unit (kg/portions/pieces): Prepared: Served: Error: Require 0 <= served <= prepared.
+
+SMART CANTEEN | 1 Add | 2 View | 3 Daily summary
+4 Item summary | 5 Waste ranking | 6 Estimate | 0 Exit
+Choice: 
